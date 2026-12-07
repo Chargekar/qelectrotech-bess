@@ -6,17 +6,17 @@
    "last_seen": "2025 CEC (Title 24 Part 3) eff 2026-01-01; errata Part 3 eff 2026-01-01; next cycle not posted"
   },
   "NFPA-70": {
-   "last_checked": "2026-11-16",
-   "last_url": "https://docinfofiles.nfpa.org/files/AboutTheCodes/70/NFPA_70_Proposed_TIA_1915.pdf",
-   "last_seen": "2026 edition; proposed TIAs to 2026 ed (latest log 1915, comments closed 2026-07-07); next cycle A2028"
+   "last_checked": "2026-12-06",
+   "last_url": "https://docinfofiles.nfpa.org/files/AboutTheCodes/70/NFPA_70_Proposed_TIA_1956.pdf",
+   "last_seen": "2026 edition; TIA 26-2 (690.12(C)) issued; proposed TIAs latest log 1956 (comments closed 2026-11-20); next cycle A2028"
   },
   "CA-ENERGY": {
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-06",
    "last_url": "https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/2025-building-energy-efficiency",
    "last_seen": "2025 Energy Code eff 2026-01-01; BESS capacity corrections NOA 2025-06-09; 2028 code adopt 2027 eff 2029-01-01 (docket 25-BSTD-03)"
   },
   "CA-ENERGY-BLUEPRINT": {
-   "last_checked": "2026-11-16",
+   "last_checked": "2026-12-06",
    "last_url": "https://www.energy.ca.gov/newsroom/blueprint-newsletter",
    "last_seen": "Blueprint 5 Summer 2026; no battery/PV items; Spring 2026 had PV and BESS Q&A"
   },
@@ -56,5 +56,69 @@
    "last_seen": "R.25-08-004 opened 2025-08-20; latest resolution E-5260 2024-05-09"
   }
  },
- "queue": []
+ "queue": [
+  {
+   "id": "WT-0001",
+   "kind": "discrepancy",
+   "raised": "2026-12-06",
+   "status": "open",
+   "summary": "clause:CA-T24-P6-2022:140.10(b): 2022 Eq 140.10-B is kWhbatt = kWPVdc x B / D^0.5 (D = rated AC to AC round-trip efficiency; kWhbatt = rated usable energy capacity); seed BKWH kW_PVdc*B omits the D^0.5 divisor. Eq 140.10-C kWbatt = kWPVdc x C matches BKW. The same seed clause also covers 2025, where the form differs (CEC-400-2025-010-F): kWhbatt = (CFA x B)/(1000 x C^0.5), SARA adjustment Eq 140.10-C, kWbatt = kWhbatt/4",
+   "evidence": "https://www.energy.ca.gov/sites/default/files/2022-12/CEC-400-2022-010_CMF.pdf",
+   "affects": [
+    "clause:CA-T24-P6-2022:140.10(b)"
+   ]
+  },
+  {
+   "id": "WT-0002",
+   "kind": "external-change",
+   "raised": "2026-12-06",
+   "status": "open",
+   "summary": "NFPA 70 (NEC) current and next edition: was \"2026 edition; proposed TIAs to 2026 ed (latest log 1915, comments closed 2026-07-07); next cycle A2028\", now \"2026 edition; TIA 26-2 (690.12(C)) issued; proposed TIAs latest log 1956 (comments closed 2026-11-20); next cycle A2028\". Proposed logs 1952 (new 705.12(C)) and 1956 (new 705.102) on cord-and-plug power sources, for 2020/2023/2026 editions, not adopted. TIA 26-2 on 690.12(C) issued 2025-08-20, effective 2025-09-09, first recorded now (not new): https://docinfofiles.nfpa.org/files/AboutTheCodes/70/TIA_70_26_2.pdf",
+   "evidence": "https://docinfofiles.nfpa.org/files/AboutTheCodes/70/NFPA_70_Proposed_TIA_1956.pdf",
+   "affects": [
+    "clause:NEC-2017:705.60",
+    "clause:NEC-2017:705.65",
+    "clause:NEC-2020:110.26(A)(1)",
+    "clause:NEC-2020:240.4(B)",
+    "clause:NEC-2020:240.6(A)",
+    "clause:NEC-2020:250.122",
+    "clause:NEC-2020:310.16",
+    "clause:NEC-2020:690.12",
+    "clause:NEC-2020:690.7(A)",
+    "clause:NEC-2020:690.8(A)(1)",
+    "clause:NEC-2020:705.11",
+    "clause:NEC-2020:705.12(B)(3)(1)",
+    "clause:NEC-2020:705.12(B)(3)(2)",
+    "clause:NEC-2020:705.12(B)(3)(3)",
+    "clause:NEC-2020:705.13",
+    "clause:NEC-2020:705.20",
+    "clause:NEC-2020:705.28",
+    "clause:NEC-2020:705.30",
+    "clause:NEC-2020:706.15",
+    "clause:NEC-2020:706.30",
+    "clause:NEC-2020:706.31",
+    "clause:NEC-2020:Chapter 9 Table 8",
+    "clause:NEC-2023:110.26(A)(1)",
+    "clause:NEC-2023:240.4(B)",
+    "clause:NEC-2023:240.6(A)",
+    "clause:NEC-2023:250.122",
+    "clause:NEC-2023:310.16",
+    "clause:NEC-2023:690.12",
+    "clause:NEC-2023:690.7(A)",
+    "clause:NEC-2023:690.8(A)(1)",
+    "clause:NEC-2023:705.11",
+    "clause:NEC-2023:705.12(B)(3)(1)",
+    "clause:NEC-2023:705.12(B)(3)(2)",
+    "clause:NEC-2023:705.12(B)(3)(3)",
+    "clause:NEC-2023:705.13",
+    "clause:NEC-2023:705.20",
+    "clause:NEC-2023:705.28",
+    "clause:NEC-2023:705.30",
+    "clause:NEC-2023:706.15",
+    "clause:NEC-2023:706.30",
+    "clause:NEC-2023:706.31",
+    "clause:NEC-2023:Chapter 9 Table 8"
+   ]
+  }
+ ]
 }
