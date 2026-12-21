@@ -2,7 +2,21 @@
 
 Flags only. Nothing here changes truth_seed.json. Resolve an item by adding a new edition/clause/verification to the seed (then `watchtower.py log`), and set its status in watchtower/state.json to `resolved` or `dismissed` with a reason.
 
-Open: 3  |  Total: 3  |  Updated: 2026-12-13
+Open: 5  |  Total: 5  |  Updated: 2026-12-20
+
+## WT-0004  external-change  (2026-12-20)
+
+California Fire Code (Title 24 Part 9) ESS chapter: was "2025 CFC Part 9 with January 2026 errata; no supplement listed", now "2025 CFC Part 9 with January 2026 errata; no supplement published; 2025 intervening cycle SFM 03/25 proposes 1207 refs move to NFPA 855-2026, adoption not shown". ICC CAFC2025P2 page unreachable (client error); ICC listing title still 'with January 2026 Errata'; SFM 03/25 ISOR item 7-1 deletes NFPA 855 2023 refs in 1207 and adopts 2026 ed; listed at BSC 2026-05-06 meeting, no adoption or effective date shown
+
+Evidence: <https://www.dgs.ca.gov/-/media/Divisions/BSC/03-Rulemaking/2025-Intervening-Cycle/CAC/2026-02-17-BFO-SDLF/SFM-03-25-ISOR-PT9.pdf>
+Affects (2): `clause:CA-CFC-2022:1207`, `clause:CA-CFC-2025:1207`
+
+## WT-0005  discrepancy  (2026-12-20)
+
+clause:CA-T24-P6-2025:140.10(b): 2025 Part 6 p365-368: 140.10(b) 'Battery energy storage system (BESS) requirements'; Eq 140.10-B kWhbatt = (CFA x B)/(1,000 x C^0.5), B in Wh/ft2 from Table 140.10-B keyed by building type and climate zone (CZ 1-16, NR allowed), C = AC to AC round-trip efficiency; Eq 140.10-C SARA adjustment; Eq 140.10-D kWbatt = kWhbatt/4. Seed row (shared 2022/2025) uses BKWH kW_PVdc*B, BKW kW_PVdc*C and TBESS keyed by building_type only in kWh/kWdc, so formulas, table key and units do not match the 2025 edition; title wording also differs
+
+Evidence: <https://www.energy.ca.gov/sites/default/files/2025-07/CEC-400-2025-010-F_0.pdf>
+Affects (1): `clause:CA-T24-P6-2025:140.10(b)`
 
 ## WT-0001  external-change  (2026-12-13)
 
