@@ -2,7 +2,28 @@
 
 Flags only. Nothing here changes truth_seed.json. Resolve an item by adding a new edition/clause/verification to the seed (then `watchtower.py log`), and set its status in watchtower/state.json to `resolved` or `dismissed` with a reason.
 
-Open: 3  |  Total: 3  |  Updated: 2026-12-13
+Open: 6  |  Total: 6  |  Updated: 2026-12-27
+
+## WT-0004  external-change  (2026-12-27)
+
+California Fire Code (Title 24 Part 9) ESS chapter: was "2025 CFC Part 9 with January 2026 errata; no supplement listed", now "2025 CFC Part 9 with January 2026 errata; 2025 intervening cycle SFM-03-25 proposes 1207 NFPA 855 ref 2023 to 2026 ed; supplement date not shown". ICC CAFC2025P2 pages returned client_error (edition title with Jan 2026 errata seen only in ICC search listing); BSC ISOR SFM-03-25 item 7-1 would replace NFPA 855-2023 refs in 1207 with 2026 ed (proposed, CAC 2026-02-17), no effective date stated
+
+Evidence: <https://www.dgs.ca.gov/-/media/Divisions/BSC/03-Rulemaking/2025-Intervening-Cycle/CAC/2026-02-17-BFO-SDLF/SFM-03-25-ISOR-PT9.pdf>
+Affects (2): `clause:CA-CFC-2022:1207`, `clause:CA-CFC-2025:1207`
+
+## WT-0005  external-change  (2026-12-27)
+
+CPUC Electric Rule 21 proceedings and tariff updates: was "R.25-08-004 opened 2025-08-20; latest resolution E-5260 2024-05-09", now "R.25-08-004 open (opened 2025-08-20); latest Rule 21 decision D.24-12-034 2024-12-23; no Rule 21 resolution listed; PD R.21-06-017 Track 3 FSC 2026-10-20 (Rules 2/3)". Rule 21 history page lists R.25-08-004 active and D.24-12-034 as newest decision, no resolutions; E-5260 not re-confirmed this week; also read PD mailed 2026-10-20 in R.21-06-017 (docs.cpuc.ca.gov M624/K559) on flexible service connections and smart inverter operationalization, edits Rules 2 and 3 not Rule 21, no legal effect until voted
+
+Evidence: <https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/rule-21-interconnection/rulemaking-and-regulatory-history>
+Affects (1): `clause:CPUC-R21-CUR:Rule 21`
+
+## WT-0006  discrepancy  (2026-12-27)
+
+clause:CA-T24-P6-2025:140.10(b): 2025 Part 6 (CEC-400-2025-010-F) p366-367: Eq 140.10-B kWhbatt = (CFA x B)/(1,000 x C^0.5), B in Wh/ft2 CFA (Table 140.10-B), C = rated AC to AC round-trip efficiency, kWhbatt = Minimum Rated Usable Energy Capacity; Eq 140.10-C is the SARA-adjusted energy form; Eq 140.10-D kWbatt = kWhbatt/4. Seed BKWH kW_PVdc*B and BKW kW_PVdc*C (shared with 2022) do not match the 2025 form; title and locator match
+
+Evidence: <https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf>
+Affects (1): `clause:CA-T24-P6-2025:140.10(b)`
 
 ## WT-0001  external-change  (2026-12-13)
 
